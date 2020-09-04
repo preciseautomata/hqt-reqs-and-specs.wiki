@@ -12,9 +12,14 @@ The Enterprise Inventory is a Logical entity that represents the cumulative inve
 
 The inventories will maintain the following type of SKUs
 1. Cups
+   * UOM - Pieces
 2. Add-Ons
+   * UOM - Packets
 3. Cutlery
+   * UOM - Pieces
 4. Labels
-5. Taste Enhancer Packets
+   * UOM - Sheets(?)
+5. Taste Enhancers
+   * UOM - Packets
 
 
