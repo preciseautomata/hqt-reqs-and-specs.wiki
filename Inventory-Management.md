@@ -8,9 +8,13 @@ The Inventories at HQT are hierarchically structured with each layer representin
       * Area Inventory
         * Machine Inventory
 
-The Enterprise Inventory is a Logical entity that represents the cumulative inventory across all other levels.
-The State Inventory is a single warehouse/storage.
-The City inventory is a Distribution Center from where daily inflow and outgo of items will take place.
-The Area Inventory is a Physical location from where Service Engineers will pick up items to replenish machines. City inventory will ensure the area inventories maintain the stock keeping levels.
-The Machine Inventory is the number of cups inside a machine.
+The Enterprise Inventory is a Logical entity that represents the cumulative inventory across all other levels. The State Inventory is a single warehouse/storage. The City inventory is a Distribution Center from where daily inflow and outgo of items will take place. The Area Inventory is a Physical location from where Service Engineers will pick up items to replenish machines. City inventory will ensure the area inventories maintain the stock keeping levels. The Machine Inventory is the number of cups inside a machine.
+
+The inventories will maintain the following type of SKUs
+1. Cups
+2. Add-Ons
+3. Cutlery
+4. Labels
+5. Taste Enhancer Packets
+
 
