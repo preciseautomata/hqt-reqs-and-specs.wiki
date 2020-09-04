@@ -4,9 +4,9 @@
 The Inventories at HQT are hierarchically structured with each layer representing a distinct geographical range.
 * Enterprise Inventory
   * State Inventory
-  * City Inventory
-  * Area Inventory
-  * Machine Inventory
+    * City Inventory
+      * Area Inventory
+        * Machine Inventory
 
 The Enterprise Inventory is a Logical entity that represents the cumulative inventory across all other levels.
 The State Inventory is a single warehouse/storage.
